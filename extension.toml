@@ -1,0 +1,7 @@
+id = "agenta"
+name = "Agenta Theme"
+version = "0.1.0"
+schema_version = 1
+authors = ["keith <keith@keithrowell.com>"]
+description = "Agenta theme for Zed.\nArchival palette — Obsidian, Cinnabar, Verdigris on Parchment. Editorial restraint for code."
+repository = "https://github.com/keithrowell/zed-theme-agenta.git"
